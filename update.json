@@ -1,8 +1,8 @@
 {
-  "version": "0.4.0",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.4.0-win64.zip",
-  "sha256": "edb17bd9410a95a4215167926fab388c8eb374be28140b65734800568645bb89",
-  "size": 15037396,
+  "version": "0.4.1",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.4.1-win64.zip",
+  "sha256": "19889571e9f1004872a73b82254def8647a7e1875c4a80ae65993218724820d6",
+  "size": 14919100,
   "date": "2026-12-07",
-  "notes": "新增 SideStore 安裝路線（iloader + LocalDevVPN，手機自己續簽）：畫面指引與掃 QR 安裝 WDA"
+  "notes": "移除 SideStore 功能"
 }
