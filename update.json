@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.1-win64.zip",
-  "sha256": "f526a19f987856788803d02c286e590e8cbaeb90906136020aa9aa7acf44fe18",
-  "size": 15037500,
+  "version": "0.3.2",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.2-win64.zip",
+  "sha256": "2727574b542e946457f2673d7934d4ab8695b43c6e4fbb81f4736846b905676b",
+  "size": 14919272,
   "date": "2026-12-07",
-  "notes": "AltStore：新增「允許防火牆」按鈕與連線自我檢測說明"
+  "notes": "移除 AltStore 功能；簽名以 Sideloadly（免費 ID，每 7 天重簽）或付費帳號一鍵簽為主"
 }
