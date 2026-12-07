@@ -1,8 +1,8 @@
 {
-  "version": "0.4.1",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.4.1-win64.zip",
-  "sha256": "19889571e9f1004872a73b82254def8647a7e1875c4a80ae65993218724820d6",
-  "size": 14919100,
+  "version": "0.5.0",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.5.0-win64.zip",
+  "sha256": "28d65e16396ea701ead6e7ba8cac6834aa187b80c6e7098ebdf896016783de6c",
+  "size": 14920417,
   "date": "2026-12-07",
-  "notes": "移除 SideStore 功能"
+  "notes": "鍵盤直接打進手機：點手機畫面後 Ctrl+V 直接貼上電腦剪貼簿、Ctrl+C 抓手機剪貼簿、一般打字與中文輸入法直接輸入"
 }
