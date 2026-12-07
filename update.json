@@ -1,8 +1,8 @@
 {
-  "version": "0.3.2",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.2-win64.zip",
-  "sha256": "2727574b542e946457f2673d7934d4ab8695b43c6e4fbb81f4736846b905676b",
-  "size": 14919272,
+  "version": "0.4.0",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.4.0-win64.zip",
+  "sha256": "edb17bd9410a95a4215167926fab388c8eb374be28140b65734800568645bb89",
+  "size": 15037396,
   "date": "2026-12-07",
-  "notes": "移除 AltStore 功能；簽名以 Sideloadly（免費 ID，每 7 天重簽）或付費帳號一鍵簽為主"
+  "notes": "新增 SideStore 安裝路線（iloader + LocalDevVPN，手機自己續簽）：畫面指引與掃 QR 安裝 WDA"
 }
