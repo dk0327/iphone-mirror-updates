@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.0-win64.zip",
-  "sha256": "5b3c4e374a3bd8886fe8c5a8eea0c694f665f6fdb014dad3dbc7293f9c4c40d9",
-  "size": 15036764,
+  "version": "0.3.1",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.1-win64.zip",
+  "sha256": "f526a19f987856788803d02c286e590e8cbaeb90906136020aa9aa7acf44fe18",
+  "size": 15037500,
   "date": "2026-12-07",
-  "notes": "新增 AltStore 安裝（掃 QR 安裝 WDA，免費 Apple ID 自動續簽）；新增付費帳號一鍵簽名安裝；連線時自動對上被改過的 WDA bundle id 並檢查是否已安裝"
+  "notes": "AltStore：新增「允許防火牆」按鈕與連線自我檢測說明"
 }
