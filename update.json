@@ -1,8 +1,8 @@
 {
-  "version": "0.1.1",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.1.1-win64.zip",
-  "sha256": "9d719fc31141d4ce73448cf712bcd70ae3159cda7478f5ecf88ae56e66502988",
-  "size": 11916960,
+  "version": "0.2.0",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.2.0-win64.zip",
+  "sha256": "7dea42876d638e9f1fa419b23cc07ece3faab26b84f5cb96cf2a455bed66dbc1",
+  "size": 14803284,
   "date": "2026-12-07",
-  "notes": "修正準備 WDA 安裝檔：改由程式內建下載與打包（支援中文路徑），不再經過 cmd/PowerShell；介面新增「① 準備 WDA 安裝檔」按鈕"
+  "notes": "新增「USB 診斷」（檢查 Apple 服務、usbmuxd、USB 驅動、裝置信任並提供修復按鈕）；新增獨立更新程式 updater.exe"
 }
