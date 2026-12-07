@@ -1,8 +1,8 @@
 {
-  "version": "0.1.0",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.1.0-win64.zip",
-  "sha256": "e879622cce4e730231af54abd641752b796dce2dd0123bb7b8ed2efdcd8e5f12",
-  "size": 11887328,
+  "version": "0.1.1",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.1.1-win64.zip",
+  "sha256": "9d719fc31141d4ce73448cf712bcd70ae3159cda7478f5ecf88ae56e66502988",
+  "size": 11916960,
   "date": "2026-12-07",
-  "notes": "第一版：USB/Wi‑Fi 投影、點擊滑動、雙向剪貼簿、截圖、自動更新"
+  "notes": "修正準備 WDA 安裝檔：改由程式內建下載與打包（支援中文路徑），不再經過 cmd/PowerShell；介面新增「① 準備 WDA 安裝檔」按鈕"
 }
