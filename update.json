@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
-  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.2.0-win64.zip",
-  "sha256": "7dea42876d638e9f1fa419b23cc07ece3faab26b84f5cb96cf2a455bed66dbc1",
-  "size": 14803284,
+  "version": "0.3.0",
+  "url": "https://raw.githubusercontent.com/dk0327/iphone-mirror-updates/main/releases/iphone-mirror-0.3.0-win64.zip",
+  "sha256": "5b3c4e374a3bd8886fe8c5a8eea0c694f665f6fdb014dad3dbc7293f9c4c40d9",
+  "size": 15036764,
   "date": "2026-12-07",
-  "notes": "新增「USB 診斷」（檢查 Apple 服務、usbmuxd、USB 驅動、裝置信任並提供修復按鈕）；新增獨立更新程式 updater.exe"
+  "notes": "新增 AltStore 安裝（掃 QR 安裝 WDA，免費 Apple ID 自動續簽）；新增付費帳號一鍵簽名安裝；連線時自動對上被改過的 WDA bundle id 並檢查是否已安裝"
 }
